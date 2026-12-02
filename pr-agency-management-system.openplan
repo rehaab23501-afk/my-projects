@@ -1,0 +1,1612 @@
+{
+  "version": 2,
+  "name": "PR- AGENCY MANAGEMENT SYSTEM",
+  "organization": "",
+  "manager": "",
+  "status": "Baselined",
+  "issueDate": "2026-11-23",
+  "start": "2026-11-23",
+  "statusDate": "2027-01-28",
+  "budget": 850000,
+  "currency": "Rs.",
+  "currencyCode": "",
+  "hoursPerDay": 8,
+  "workDays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holidays": [],
+  "customFields": [],
+  "baseline": {
+    "savedAt": "2026-11-29T15:09:12.490Z",
+    "tasks": {
+      "10": {
+        "start": "2026-11-23",
+        "finish": "2026-11-30",
+        "duration": 6,
+        "cost": 0,
+        "work": 48
+      },
+      "11": {
+        "start": "2026-11-23",
+        "finish": "2026-11-24",
+        "duration": 2,
+        "cost": 0,
+        "work": 16
+      },
+      "12": {
+        "start": "2026-11-25",
+        "finish": "2026-11-26",
+        "duration": 2,
+        "cost": 0,
+        "work": 16
+      },
+      "13": {
+        "start": "2026-11-27",
+        "finish": "2026-11-30",
+        "duration": 2,
+        "cost": 0,
+        "work": 16
+      },
+      "14": {
+        "start": "2026-12-01",
+        "finish": "2026-12-16",
+        "duration": 12,
+        "cost": 0,
+        "work": 96
+      },
+      "15": {
+        "start": "2026-12-01",
+        "finish": "2026-12-03",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "16": {
+        "start": "2026-12-04",
+        "finish": "2026-12-08",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "17": {
+        "start": "2026-12-09",
+        "finish": "2026-12-11",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "18": {
+        "start": "2026-12-14",
+        "finish": "2026-12-16",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "19": {
+        "start": "2026-12-17",
+        "finish": "2026-12-29",
+        "duration": 9,
+        "cost": 0,
+        "work": 96
+      },
+      "20": {
+        "start": "2026-12-17",
+        "finish": "2026-12-21",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "21": {
+        "start": "2026-12-17",
+        "finish": "2026-12-21",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "22": {
+        "start": "2026-12-22",
+        "finish": "2026-12-24",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "23": {
+        "start": "2026-12-25",
+        "finish": "2026-12-29",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "24": {
+        "start": "2026-12-22",
+        "finish": "2027-01-12",
+        "duration": 16,
+        "cost": 0,
+        "work": 192
+      },
+      "25": {
+        "start": "2026-12-22",
+        "finish": "2026-12-25",
+        "duration": 4,
+        "cost": 0,
+        "work": 32
+      },
+      "26": {
+        "start": "2026-12-28",
+        "finish": "2026-12-31",
+        "duration": 4,
+        "cost": 0,
+        "work": 32
+      },
+      "27": {
+        "start": "2027-01-01",
+        "finish": "2027-01-05",
+        "duration": 2.5,
+        "cost": 0,
+        "work": 40
+      },
+      "28": {
+        "start": "2026-12-28",
+        "finish": "2026-12-31",
+        "duration": 4,
+        "cost": 0,
+        "work": 32
+      },
+      "29": {
+        "start": "2027-01-06",
+        "finish": "2027-01-07",
+        "duration": 2,
+        "cost": 0,
+        "work": 32
+      },
+      "30": {
+        "start": "2027-01-08",
+        "finish": "2027-01-12",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "31": {
+        "start": "2027-01-13",
+        "finish": "2027-01-21",
+        "duration": 7,
+        "cost": 0,
+        "work": 64
+      },
+      "32": {
+        "start": "2027-01-13",
+        "finish": "2027-01-15",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "33": {
+        "start": "2027-01-18",
+        "finish": "2027-01-20",
+        "duration": 3,
+        "cost": 0,
+        "work": 24
+      },
+      "34": {
+        "start": "2027-01-21",
+        "finish": "2027-01-21",
+        "duration": 1,
+        "cost": 0,
+        "work": 16
+      },
+      "35": {
+        "start": "2027-01-22",
+        "finish": "2027-01-28",
+        "duration": 5,
+        "cost": 0,
+        "work": 40
+      },
+      "36": {
+        "start": "2027-01-22",
+        "finish": "2027-01-25",
+        "duration": 2,
+        "cost": 0,
+        "work": 16
+      },
+      "37": {
+        "start": "2027-01-26",
+        "finish": "2027-01-27",
+        "duration": 2,
+        "cost": 0,
+        "work": 16
+      },
+      "38": {
+        "start": "2027-01-28",
+        "finish": "2027-01-28",
+        "duration": 1,
+        "cost": 0,
+        "work": 8
+      },
+      "40": {
+        "start": "2027-01-28",
+        "finish": "2027-01-28",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      },
+      "42": {
+        "start": "2027-01-21",
+        "finish": "2027-01-21",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      },
+      "43": {
+        "start": "2027-01-12",
+        "finish": "2027-01-12",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      },
+      "44": {
+        "start": "2026-12-29",
+        "finish": "2026-12-29",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      },
+      "45": {
+        "start": "2026-12-16",
+        "finish": "2026-12-16",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      },
+      "46": {
+        "start": "2026-11-23",
+        "finish": "2026-11-23",
+        "duration": 0,
+        "cost": 0,
+        "work": 0
+      }
+    }
+  },
+  "nextUid": 47,
+  "tasks": [
+    {
+      "uid": 10,
+      "name": "Project Initiation & Planning",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 11,
+      "name": "Define Project Scope & Objectives",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [],
+      "assignments": [
+        {
+          "res": 1,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-23",
+      "actualFinish": "2026-11-24",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 12,
+      "name": "Stakeholder & Role Analysis (CEO, COO, CFO, Manager, Client)",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 11,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 1,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-25",
+      "actualFinish": "2026-11-26",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 13,
+      "name": "Resource & Timeline Planning",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 12,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 1,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-27",
+      "actualFinish": "2026-11-30",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 46,
+      "name": "M1: Planning Approved",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-30",
+      "actualFinish": "2026-11-30",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 14,
+      "name": "Requirement Engineering",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 15,
+      "name": "Gather Client & Brand Info Requirements",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 3,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-01",
+      "actualFinish": "2026-12-03",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 16,
+      "name": "Gather PR Campaign & Press Release Requirements",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 3,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-04",
+      "actualFinish": "2026-12-08",
+      "splits": [],
+      "levelDelay": 3,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 17,
+      "name": "Gather Billing, Invoice & Financial Requirements",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 3,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-09",
+      "actualFinish": "2026-12-11",
+      "splits": [],
+      "levelDelay": 6,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 18,
+      "name": "Prepare SRS Document",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 15,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 16,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 17,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 3,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-14",
+      "actualFinish": "2026-12-16",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 45,
+      "name": "M2: Requirements Approved",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 18,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-16",
+      "actualFinish": "2026-12-16",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 19,
+      "name": "System & UI/UX Design",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 20,
+      "name": "Design Database Schema (Users, Campaigns, Invoices)",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 18,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-17",
+      "actualFinish": "2026-12-21",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 21,
+      "name": "Design Executive Dashboards (CEO & COO Views)",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 18,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 5,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-17",
+      "actualFinish": "2026-12-21",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 22,
+      "name": "Design Manager & Client Portal Wireframes",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 21,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 5,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-22",
+      "actualFinish": "2026-12-24",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 23,
+      "name": "Design CFO Billing & Payment Screens",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 22,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 5,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-25",
+      "actualFinish": "2026-12-29",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 44,
+      "name": "M3: Design Completed",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 23,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-29",
+      "actualFinish": "2026-12-29",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 24,
+      "name": "System Development",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 25,
+      "name": "Develop Auth & Role-Based Access (All 5 Roles)",
+      "level": 2,
+      "duration": 4,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 20,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-22",
+      "actualFinish": "2026-12-25",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 26,
+      "name": "Develop Client Portal (Brand Info, PR Request, Approval)",
+      "level": 2,
+      "duration": 4,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 22,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-28",
+      "actualFinish": "2026-12-31",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 27,
+      "name": "Develop PR Manager Module (Press Releases, Strategy)",
+      "level": 2,
+      "duration": 2.5,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 22,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        },
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-01",
+      "actualFinish": "2027-01-05",
+      "splits": [],
+      "levelDelay": 4,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 28,
+      "name": "Develop COO Operations Module (Assign Tasks, Supervision)",
+      "level": 2,
+      "duration": 4,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 21,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-12-28",
+      "actualFinish": "2026-12-31",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 29,
+      "name": "Develop CFO Finance Module (Invoices, Payments, Reports)",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 23,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        },
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-06",
+      "actualFinish": "2027-01-07",
+      "splits": [],
+      "levelDelay": 5,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 30,
+      "name": "Develop CEO Analytics Module (Business Reports, Depts)",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 28,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 29,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-08",
+      "actualFinish": "2027-01-12",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 43,
+      "name": "M4: Development Completed",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 30,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-12",
+      "actualFinish": "2027-01-12",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 31,
+      "name": "Testing & Quality Assurance",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 32,
+      "name": "Unit & Integration Testing",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 26,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 27,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 30,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-13",
+      "actualFinish": "2027-01-15",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 33,
+      "name": "End-to-End Workflow Testing (Request to Payment)",
+      "level": 2,
+      "duration": 3,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 32,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-18",
+      "actualFinish": "2027-01-20",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 34,
+      "name": "Bug Fixing & Performance Optimization",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 33,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        },
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-21",
+      "actualFinish": "2027-01-21",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 42,
+      "name": "M5: Testing Completed",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 34,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-21",
+      "actualFinish": "2027-01-21",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 35,
+      "name": "Deployment & Closure",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 36,
+      "name": "Server Setup & Live Deployment",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 34,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-22",
+      "actualFinish": "2027-01-25",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 37,
+      "name": "User Training & Final Documentation",
+      "level": 2,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 36,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 1,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-26",
+      "actualFinish": "2027-01-27",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 38,
+      "name": "Final Project Review & Handover",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 37,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 1,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-28",
+      "actualFinish": "2027-01-28",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 40,
+      "name": "M6: System Deployed",
+      "level": 2,
+      "duration": 0,
+      "milestone": true,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 38,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2027-01-28",
+      "actualFinish": "2027-01-28",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    }
+  ],
+  "resources": [
+    {
+      "uid": 1,
+      "name": "Project Manager",
+      "initials": "PM",
+      "role": "Project Manager",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 2000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": null
+    },
+    {
+      "uid": 3,
+      "name": "Business Analyst",
+      "initials": "BA",
+      "role": "Business Analyst",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    },
+    {
+      "uid": 5,
+      "name": "UI/UX Designer",
+      "initials": "UD",
+      "role": "UI/UX Designer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    },
+    {
+      "uid": 6,
+      "name": "Backend Developer",
+      "initials": "BD",
+      "role": "Backend Developer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    },
+    {
+      "uid": 7,
+      "name": "Frontend Developer",
+      "initials": "FD",
+      "role": "Frontend Developer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    },
+    {
+      "uid": 8,
+      "name": "QA Tester",
+      "initials": "QT",
+      "role": "QA Tester",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1200,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    },
+    {
+      "uid": 9,
+      "name": "DevOps Engineer",
+      "initials": "DE",
+      "role": "DevOps Engineer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1200,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 1
+    }
+  ]
+}
